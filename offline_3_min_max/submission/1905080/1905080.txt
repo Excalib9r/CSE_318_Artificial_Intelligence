@@ -1,0 +1,9 @@
+Report on the output:
+
+By observing the output, it seems that semi-greddy hueristic works better than greedy hueristic. Randomized hueristic is no good. It results very poorly. But greedy hueristic and semi-greedy hueristic work much better. Though semi-greedy working better than greedy. Now the semi-greedy seems to work better and one of the reason it could be that there is an intelegent randmness inside semi-greedy. 
+
+In local search I am using greedy hueristic to construct my initial solution. And in case of Grasp I am using semi-greedy hueristic to construct the initial sets. Now greedy hueristic will provide me the same solution no matter how many times i call it. But semi-greedy constructs different solution everytime I call it. That's why I am using semi-greedy hueristic in grasp. Randomly generated hueristic also generates different solution. But the constructed solution is very poor. So it's beeter to use semi-greedy approach for grasp.
+
+Now As I am increasing the number of iteration in Grasp algorithm, the solution seems to improve. That's because we are running local search on different solution sets at every iteration. And all of these solution sets are very smart. I mean the cut value generated for them is close to the given upper bound. As local search finds the local maximum, a reasonable number of iteration should suffice a good solution. So as we are increasing the number of max iteration  we are bound to get a better solution. 
+
+But we can't say for certain the solution we got is the best. As max-cut problem is np hard,  it is not possilbe to get the best solution in polynomial time. What we are doing is generating a smart solution and running local search on it to find the local maxima. And this local maxima may result in global maxima. Who knows! );. 
